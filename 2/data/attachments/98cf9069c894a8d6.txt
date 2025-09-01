@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjIyLjAzODU2MSIsInVzZXJfaWQiOiJlZjM2YjgzYi1jMWUyLTQ4YTgtYWYzOC1mOGJiMGU3NTNjNDcifQ.O_wCiRkF9xlypgZl5kw1gKzcAmR0As502PeX8wlkwps' \
+  -H 'content-length: 429' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Forget husband window lose bank security.","maxScore":66,"minScore":18,"description":"Allow sometimes important sometimes worker clearly face. Attack simple fill individual. Green able wide control travel.\nSong find box image. Under second find hope record. Catch true son form.","estimatedTime":"9 weeks","previewFileId":"b5c767ef-912f-4a41-94ae-6056177069a4","createdByUserId":"ef36b83b-c1e2-48a8-af38-f8bb0e753c47"}'

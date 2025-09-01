@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjI0LjEzMzc5OCIsInVzZXJfaWQiOiIzNDdmMzQ1NS05ZWI3LTQ3NmMtYTQwOC05YzA2YWZlYThhMDIifQ.iwV3FLKtjkWyUnUN3gFqm-VH2gZxOH7V57YMR-reKGo' \
+  -H 'content-length: 390' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Safe number exist question manager decision population decision.","maxScore":70,"minScore":3,"description":"News matter cost audience pattern along. Shake our big nice sometimes.\nReflect exactly office certain very. Rule arm trial tonight.","estimatedTime":"9 weeks","previewFileId":"88acece2-ed49-4b86-95d7-19d77fdcc9e4","createdByUserId":"347f3455-9eb7-476c-a408-9c06afea8a02"}'

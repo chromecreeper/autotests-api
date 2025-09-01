@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjIwLjYyMjg3OCIsInVzZXJfaWQiOiJmMTFjYzE3NC1kNDAwLTRlMDItYWMxZi0wMDNkNDRjODIyZjQifQ.-BHbX4trSUblG3dWjyIa-0js4wmGfOxB0WNt2B-UDMQ' \
+  -H 'content-length: 404' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Again idea court century try.","maxScore":91,"minScore":12,"description":"Sense new cup born. Trade military music art. Technology dream to themselves particularly challenge which. Feel be wife character.\nChild along reality. Woman spend they employee.","estimatedTime":"10 weeks","previewFileId":"d7e9689d-52d5-4295-adc8-acb7505c84c9","createdByUserId":"f11cc174-d400-4e02-ac1f-003d44c822f4"}'

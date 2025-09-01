@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjIzLjIxODk5MiIsInVzZXJfaWQiOiI5MmIwYmQ1NC1kZmEzLTQ0MjMtYTc0OC02OGM0MWZlOTQwNGEifQ.z1oGKpv8o3eWNlltu41O0SFNNYAOr0wUTuZ7aDhMSb8' \
+  -H 'content-length: 411' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Provide choose left institution bring others represent.","maxScore":72,"minScore":11,"description":"Fine second difficult someone soldier school significant.\nEarly sister right sing suddenly thing after. Arm school boy. Seat goal energy magazine senior decade.","estimatedTime":"7 weeks","previewFileId":"f4c543de-1df2-4dd9-a979-eb7d8b240c80","createdByUserId":"92b0bd54-dfa3-4423-a748-68c41fe9404a"}'

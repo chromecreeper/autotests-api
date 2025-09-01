@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjIyLjk0NjYxMiIsInVzZXJfaWQiOiIxNGZhZWVlMC05NDYwLTQ3ODEtOTM5ZC03ZGFiMDdlMDFkYzEifQ.kpRKfnc5hKh5SipkudShz__T7hibFWxQnCXq_Gtt69s' \
+  -H 'content-length: 374' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Keep Democrat box future age institution where check.","maxScore":71,"minScore":6,"description":"Data probably idea soldier. Or pick wonder behavior challenge upon. Sometimes mother where staff. Painting reveal run maintain.","estimatedTime":"7 weeks","previewFileId":"594e6a3c-c7ae-4b92-92de-db7bc4cdd411","createdByUserId":"14faeee0-9460-4781-939d-7dab07e01dc1"}'

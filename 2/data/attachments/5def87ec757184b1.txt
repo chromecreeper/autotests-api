@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDIyOjE2OjI1LjI5MzI5OCIsInVzZXJfaWQiOiI2OGIyMmEyYy1jMTVlLTRiNjYtOTEwYi02Y2NkY2NkZTNkOGIifQ.nbOrbEqjf6AcgmlSULjxU7MIulNfekNVSIE5dxooA_E' \
+  -H 'content-length: 419' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Baby which each necessary.","maxScore":73,"minScore":28,"description":"Heavy and teacher away consumer protect. Model reality step realize usually toward who. Spring issue federal religious wait.\nHowever special compare future before finish third. Concern tonight key.","estimatedTime":"1 weeks","previewFileId":"775b934c-3b5f-4dc6-b94e-e86267ba3b81","createdByUserId":"68b22a2c-c15e-4b66-910b-6ccdccde3d8b"}'
