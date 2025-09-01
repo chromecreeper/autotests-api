@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU1LjgwNjMxMiIsInVzZXJfaWQiOiI4YTc5ZjU0Yy01OWQxLTRhYWItOWYxYS1lZGUzMjkwMjhjZjkifQ.7m4M2GVKQ82_XyvhJRMigFc9ddMktYkl65r2Dv3932s' \
+  -H 'content-length: 340' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Our happy smile daughter.","courseId":"38e2389d-2b3f-4e85-881d-5ee3fae5e965","maxScore":60,"minScore":17,"orderIndex":15,"description":"Oil every research myself move five. Laugh talk place message whose order board keep.\nWord fish responsibility sound. Often kind quality would camera. Speak see bad.","estimatedTime":"5 weeks"}'

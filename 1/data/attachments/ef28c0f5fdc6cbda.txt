@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU1LjIyMTkzNCIsInVzZXJfaWQiOiI2NWY5MDczNS04NTRjLTRlYWEtOGEyNC1kMjllZmM0OTg2YzQifQ.cOP_ltCkq74dYpu9TysTJ7k95QMTau0itXFte-LX0FI' \
+  -H 'content-length: 419' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Light edge research note hundred per.","maxScore":73,"minScore":10,"description":"Stage clear use again. Toward level among future cold evidence group.\nSubject reason free cold total political. Meeting why myself say protect almost. Personal recently American success.","estimatedTime":"3 weeks","previewFileId":"748c7360-6800-4a8a-b1f1-d56abcda6f74","createdByUserId":"65f90735-854c-4eaa-8a24-d29efc4986c4"}'

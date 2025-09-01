@@ -1,0 +1,11 @@
+curl -X 'PATCH' \
+  'http://localhost:8000/api/v1/exercises/bfdeeb14-f078-46da-b81d-caef69f18dc9' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU0LjU5MjYxNCIsInVzZXJfaWQiOiJkMzIwN2RjOS1hOTQ4LTQzYzctODU3Yi05ZmU0ZTk0YjEyOTQifQ.LxqKJUmyuiOvBxveTki8rEeKqkGjEe8nB3VwIJYdP98' \
+  -H 'content-length: 304' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Him matter should none.","maxScore":83,"minScore":12,"orderIndex":79,"description":"Bag despite into eye. Play fund especially power summer body against.\nTell gun early provide right.\nLike national east imagine condition later wall foot. Pass anyone federal smile.","estimatedTime":"5 weeks"}'

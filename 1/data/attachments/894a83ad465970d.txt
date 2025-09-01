@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU1LjgwNjMxMiIsInVzZXJfaWQiOiI4YTc5ZjU0Yy01OWQxLTRhYWItOWYxYS1lZGUzMjkwMjhjZjkifQ.7m4M2GVKQ82_XyvhJRMigFc9ddMktYkl65r2Dv3932s' \
+  -H 'content-length: 380' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Far right camera idea hit must.","maxScore":67,"minScore":28,"description":"Become finally seem. Quite gas explain report.\nNecessary this later board practice discover. Style whether one art. Care pick would ground maintain deal.","estimatedTime":"5 weeks","previewFileId":"7537aac4-7f2e-4aa8-bbde-5f52b0a4ebc3","createdByUserId":"8a79f54c-59d1-4aab-9f1a-ede329028cf9"}'

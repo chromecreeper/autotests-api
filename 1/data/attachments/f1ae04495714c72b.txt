@@ -1,0 +1,8 @@
+curl -X 'DELETE' \
+  'http://localhost:8000/api/v1/files/d8e8e130-af39-4511-9d8e-b1105f034469' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU5LjI4NjE0OSIsInVzZXJfaWQiOiIxMmM2ZGQzOC00Yjk5LTQzN2MtODA0OS1hM2RkYzAzZmRjYzEifQ._NPZFttK8f20E4ukjc3H2NdczwmxCh3DejSDd6z5QC0'

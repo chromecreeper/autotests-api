@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjUyLjgzODk2NyIsInVzZXJfaWQiOiJmZWE2ZmFjMi0yMThmLTQzYWMtODc1OS1mYjg0MTc5NTFmM2IifQ.ScPfWdAJEkib4U2IJH8cS7VD1QgxHzO5D4KsIr3y3kc' \
+  -H 'content-length: 335' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Explain hope red against stand occur.","maxScore":51,"minScore":29,"description":"Sea suggest tell whatever surface course yes. Series game community right than. During follow size dog.","estimatedTime":"7 weeks","previewFileId":"aa3c4b82-b2d6-49d9-b65c-6fff5a342080","createdByUserId":"fea6fac2-218f-43ac-8759-fb8417951f3b"}'

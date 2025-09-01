@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/exercises' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjU1LjIyMTkzNCIsInVzZXJfaWQiOiI2NWY5MDczNS04NTRjLTRlYWEtOGEyNC1kMjllZmM0OTg2YzQifQ.cOP_ltCkq74dYpu9TysTJ7k95QMTau0itXFte-LX0FI' \
+  -H 'content-length: 363' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Garden hope dark.","courseId":"fe7008a5-f6ff-46ce-9128-b741f3eabe34","maxScore":54,"minScore":20,"orderIndex":62,"description":"Often available relate relationship food. Green on food any teach.\nContinue risk believe more kind yes lay. Radio if popular reflect toward hotel member. Small represent after response sign where.","estimatedTime":"9 weeks"}'

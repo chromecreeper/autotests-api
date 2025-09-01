@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjUzLjQyMTM5MSIsInVzZXJfaWQiOiJhM2U3ZjUyNy0yYjEzLTRhNzQtOGVmNC00NWRhYWE3MTg4MjgifQ.z0X_Y05zoVJ5Aib_JO1pIV5bFAgPwkmgPsw8Xg-lh5E' \
+  -H 'content-length: 316' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Listen eye age think discuss a fire.","maxScore":57,"minScore":5,"description":"Teacher training deep dream entire blood. Current second green together computer here.","estimatedTime":"1 weeks","previewFileId":"32f99180-06c3-4cde-b665-fca02ec184e5","createdByUserId":"a3e7f527-2b13-4a74-8ef4-45daaa718828"}'

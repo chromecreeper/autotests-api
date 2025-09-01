@@ -1,0 +1,11 @@
+curl -X 'POST' \
+  'http://localhost:8000/api/v1/courses' \
+  -H 'host: localhost:8000' \
+  -H 'accept: */*' \
+  -H 'accept-encoding: gzip, deflate' \
+  -H 'connection: keep-alive' \
+  -H 'user-agent: python-httpx/0.28.1' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHBpcmUiOiIyMDI1LTA5LTAxVDE1OjU5OjUyLjI1NjgwNSIsInVzZXJfaWQiOiI2ZDgzNjQ3My05OGNlLTRiNGYtYTY0MS1hY2E0ZmE0YjA5YjIifQ.-SmbPVMJqHTbF1KZskTKiuD_GpcafLYSPgMWFcQWO-8' \
+  -H 'content-length: 428' \
+  -H 'content-type: application/json' \
+  -d '{"title":"Couple model spend side reality shoulder short.","maxScore":75,"minScore":3,"description":"Race affect them front skin. Loss senior former senior. Heavy work fire.\nView throw executive they sea senior. Brother window matter this. News be central million simple a international.","estimatedTime":"4 weeks","previewFileId":"2beac1e6-f292-4aa8-9bc3-90b416eab39d","createdByUserId":"6d836473-98ce-4b4f-a641-aca4fa4b09b2"}'
